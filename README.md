@@ -40,6 +40,7 @@ Autorem jest [Kacper Szurek](https://youtube.com/c/kacperszurek)
 * [Things](https://culturedcode.com/things/sale/) - aplikacja todo na urządzenia Apple - `30%` taniej
 * [Browserling](https://www.browserling.com/web-testing/pricing) - przeglądarka w chmurze - `50%` taniej
 * [Standard Notes](https://standardnotes.com/plans) - szyfrowane notatki w chmurze - `50%` taniej
+* [AdverseMonitor](https://adversemonitor.com/black-friday) - monitoring wzmianek o domenach w serwisach grup ransomware i na Telegramie. Dla nowych klientów 40–60% taniej za pierwszy rok planu rocznego, bez kodu, do 1 stycznia 2027 r. [autopromocja]
 
 # Promocje security 2025
 
