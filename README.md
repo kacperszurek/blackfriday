@@ -13,6 +13,7 @@ Autorem jest [Kacper Szurek](https://youtube.com/c/kacperszurek)
 * [YubiKey 5 NFC](https://www.ceneo.pl/143807049) - zestaw dwóch sztuk za `359 PLN`
 * [Oh My Hack 2026](https://eventory.cc/event/oh-my-hack-2026/tickets)- konferencja o bezpieczeństwie - z kodem `Kacper10S` bilety `10%` taniej _(nie dotyczy biletów studenckich i KB)_
 * [TCM Security](https://tcm-sec.com/black-friday-deals/) - rożne kursy - roczny dostęp `$149.99` zamiast `$299.98`
+* [Modern Security AI Security Certification](https://www.modernsecurity.io/courses/ai-security-certification) - praktyczne szkolenie z bezpieczeństwa AI prowadzone przez prelegentów NorthSec, DEF CON i Black Hat - `20%` taniej z kodem `msec-bf20` do 4 stycznia 2027 r.
 * [1Password](https://start.1password.com/sign-up?c=CYBER25) - menadżer haseł - pierwszy rok `50%` taniej
 * [iximiuz Labs](https://labs.iximiuz.com/premium) - platforma do interaktywnej nauki o kontenerach - plan premium `65%` taniej
 * [OVH](https://www.ovhcloud.com/pl/black-friday/) - serwery VPS/dedykowane - różne promocje
