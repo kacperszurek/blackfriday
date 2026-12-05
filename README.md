@@ -22,7 +22,6 @@ Autorem jest [Kacper Szurek](https://youtube.com/c/kacperszurek)
 * [OffSec learn one](https://www.offsec.com/products/learn-one/) - roczny dostęp do kursów OffSec - `$2199` zamiast `$2749`
 * [Hacktricks](https://training.hacktricks.xyz/courses) - kursy na temat bezpieczeństwa chmury - `35%` taniej
 * [Practical TLS](https://classes.pracnet.net/courses/practical-tls) - kurs na temat SSL/TLS - `$50` zamiast `$297` z kodem `BF2026TLS` 
-  
 * [Scanify](https://scanify.to/pricing) - skaner linków, plików i adresów IP. Oferta świąteczna: 30% zniżki na Pro miesięczne, $6.99/mies. przez 3 miesiące, potem $10/mies. (`CHRISTMASPRO`); 50% zniżki na Lifetime Pro, $59 → $29.50 (`CHRISTMAS`), i na 7-dniowy dostęp, $5 → $2.50 (`CHRISTMASPASS`). Do 9 stycznia 2027 (UTC). [autopromocja]
 
 # Promocje security 2025
